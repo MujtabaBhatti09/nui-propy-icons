@@ -4,6 +4,12 @@ Icons for [NitroUI](https://nitro-ui.com). One `<Icon>` component handles import
 
 It is the NitroUI version of [`rn-propy-icons`](https://github.com/MujtabaBhatti09/rn-propy-icons).
 
+
+> [!WARNING]
+> **Early release, not yet tested on a device.** NitroUI itself is brand new (December 2026). This package is built against the published NitroUI APIs and passes TypeScript checks, but it **has not been run in a real NitroUI app yet**. Expect rough edges.
+>
+> **Issues and contributors are very welcome.** If something doesn't render or behave as documented, please [open an issue](https://github.com/MujtabaBhatti09/nui-propy-icons/issues) with your NitroUI version, platform (iOS/Android) and a snippet. Pull requests with fixes, device screenshots or tests are appreciated. See [Contributing](#contributing).
+
 > **New to NitroUI?** NitroUI is new (December 2026). Read the official docs first:
 > [Docs](https://nitro-ui.com/docs) · [Image & symbols](https://nitro-ui.com/docs/components/image) · [Installation](https://nitro-ui.com/docs/installation)
 
@@ -59,6 +65,14 @@ import Logo from './assets/logo.svg';                     // any SVG/PNG of your
 Android converts SVGs to VectorDrawables, which don't support filters, masks, clip paths or gradients. Four bundled icons use those: `DirectionArrow`, `LocationColoredPin`, `Ticket` and `Wave`. On Android, export them as PNG or simplify them. All the others convert cleanly.
 
 `color` tints the whole icon a single colour. Leave `color` unset to keep a multi-colour SVG's own colours.
+
+## Contributing
+
+This package is young, and real-device feedback is the most valuable contribution right now.
+
+1. **Report:** [open an issue](https://github.com/MujtabaBhatti09/nui-propy-icons/issues) with your NitroUI version, platform, a minimal snippet and what you expected.
+2. **Fix:** fork the repo, then `bun install`, `bun run typecheck` and `bun run build`. Open a PR against `main` that describes what you tested and on which device.
+3. **Verify:** if a component works on your device, a comment or screenshot in an issue helps too, because it tells others what's confirmed.
 
 ## License
 
