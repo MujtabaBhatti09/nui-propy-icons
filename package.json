@@ -1,0 +1,56 @@
+{
+  "name": "nui-propy-icons",
+  "version": "0.1.0",
+  "description": "Icons for NitroUI: one <Icon> for bundled SVG/PNG, SF Symbols and Material Symbols with native tinting, plus 74 ready SVG icons and a CLI to add them.",
+  "license": "MIT",
+  "author": "Mujtaba Bhatti",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MujtabaBhatti09/nui-propy-icons.git"
+  },
+  "homepage": "https://github.com/MujtabaBhatti09/nui-propy-icons#readme",
+  "bugs": "https://github.com/MujtabaBhatti09/nui-propy-icons/issues",
+  "keywords": [
+    "nitro-ui",
+    "nitroui",
+    "icons",
+    "svg",
+    "sf-symbols",
+    "material-symbols",
+    "propy"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./package.json": "./package.json",
+    "./svg/*": "./svg/*"
+  },
+  "files": [
+    "dist",
+    "svg",
+    "bin",
+    "README.md",
+    "SKILL.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --external react --external nitro-ui-renderer --external nitro-ui-core --external nui-propy-wind",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "nitro-ui-renderer": ">=0.6.0",
+    "nitro-ui-core": ">=0.6.0",
+    "nui-propy-wind": ">=0.1.0",
+    "react": ">=19"
+  },
+  "bin": {
+    "nui-propy-icons": "bin/cli.js"
+  }
+}

@@ -1,0 +1,66 @@
+<svg width="24" height="24" viewBox="0 0 1400 260" xmlns="http://www.w3.org/2000/svg">
+//   <defs>
+//     <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+//       <stop offset="0%" stop-color="#00e5ff"/>
+//       <stop offset="50%" stop-color="#b44bff"/>
+//       <stop offset="100%" stop-color="#00e5ff"/>
+//     </linearGradient>
+
+//     <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+//       <stop offset="0%" stop-color="#007bff"/>
+//       <stop offset="50%" stop-color="#c420ff"/>
+//       <stop offset="100%" stop-color="#00eaff"/>
+//     </linearGradient>
+
+//     <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="0%">
+//       <stop offset="0%" stop-color="#009688"/>
+//       <stop offset="50%" stop-color="#8e24aa"/>
+//       <stop offset="100%" stop-color="#00acc1"/>
+//     </linearGradient>
+
+//     <filter id="glow">
+//       <feGaussianBlur stdDeviation="4" result="blur"/>
+//       <feMerge>
+//         <feMergeNode in="blur"/>
+//         <feMergeNode in="SourceGraphic"/>
+//       </feMerge>
+//     </filter>
+//   </defs>
+
+//   <path
+//     d="M0 130 
+//        C150 40, 300 220, 450 130
+//        S750 40, 900 130
+//        S1200 220, 1400 130"
+//     stroke="url(#g1)"
+//     stroke-width="3"
+//     fill="none"
+//     filter="url(#glow)"
+//     opacity="0.9"
+//   />
+
+//   <path
+//     d="M0 130
+//        C100 70, 200 190, 300 130
+//        S500 70, 600 130
+//        S800 190, 900 130
+//        S1200 70, 1400 130"
+//     stroke="url(#g2)"
+//     stroke-width="2"
+//     fill="none"
+//     filter="url(#glow)"
+//     opacity="0.5"
+//   />
+
+//   <path
+//     d="M0 130
+//        C200 20, 400 240, 600 130
+//        S1000 20, 1200 130
+//        S1400 240, 1600 130"
+//     stroke="url(#g3)"
+//     stroke-width="1.6"
+//     fill="none"
+//     filter="url(#glow)"
+//     opacity="0.25"
+//   />
+// </svg>
